@@ -12,6 +12,7 @@ touch .env
 touch setup.py
 touch app.py
 touch requirements.txt
+touch .gitignore
 
 echo "Directory structure created successfully."
 
